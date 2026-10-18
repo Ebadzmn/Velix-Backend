@@ -1,7 +1,7 @@
 node_modules/
 dist/
 uploads/
-.env
 *.log
 *firebase-adminsdk*.json
 serviceAccountKey.json
+config.bat

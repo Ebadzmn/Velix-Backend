@@ -4,9 +4,9 @@
   "description": "Express.js TypeScript modular backend",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "node init && tsx watch src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
     "lint": "tsc --noEmit"
   },
   "keywords": [],
@@ -26,6 +26,7 @@
     "mongoose": "^8.12.1",
     "morgan": "^1.10.0",
     "multer": "^1.4.5-lts.1",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^6.10.0",
     "socket.io": "^4.8.1",
     "swagger-jsdoc": "^6.3.0",
